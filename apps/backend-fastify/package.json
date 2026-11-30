@@ -19,7 +19,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "packageManager": "pnpm@12.15.0",
+  "packageManager": "pnpm@12.23.0",
   "engines": {
     "node": "26.x"
   },
@@ -40,7 +40,7 @@
     "@types/webtorrent": "^3.0.0",
     "@typescript/native": "npm:typescript@^7.0.2",
     "concurrently": "^10.0.7",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "nodemon": "^3.1.14",
     "prettier": "^3.10.1",
     "rimraf": "^6.1.4",
