@@ -1,13 +1,11 @@
 module github.com/piyush-gambhir/safeshare-service
 
-go 1.27
-
-toolchain go1.27.4
+go 1.27.4
 
 require (
 	github.com/gin-contrib/cors v1.7.11
 	github.com/gin-gonic/gin v1.12.0
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/google/uuid v1.6.0
 	github.com/jackc/pgtype v1.14.4
 	github.com/jackc/pgx/v5 v5.13.0

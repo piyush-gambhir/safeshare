@@ -5,7 +5,7 @@ export function useToast() {
     const [toasts, setToasts] = useState<ToastProps[]>([]);
 
     const toast = ({ ...props }: ToastProps) => {
-        const id = Math.random().toString(36).substr(2, 9);
+        const id = Math.random().toString(36).slice(2, 11);
         setToasts((prev) => [...prev, { ...props, id }]);
     };
 

@@ -1,6 +1,6 @@
 'use client';
 
-import { type Variants, motion } from 'framer-motion';
+import { type Variants, motion, stagger } from 'framer-motion';
 import { Server, Shield, Zap } from 'lucide-react';
 import { useInView } from 'react-intersection-observer';
 
@@ -18,7 +18,7 @@ export default function Hero() {
         show: {
             opacity: 1,
             transition: {
-                staggerChildren: 0.1,
+                delayChildren: stagger(0.1),
             },
         },
     };

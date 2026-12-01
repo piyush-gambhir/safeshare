@@ -56,7 +56,7 @@ func (p *Producer) PublishCleanup(ctx context.Context, event CleanupEvent) error
 	return p.publish(ctx, ExchangeTransfers, QueueCleanup, event)
 }
 
-func (p *Producer) publish(ctx context.Context, exchange, routingKey string, message interface{}) error {
+func (p *Producer) publish(ctx context.Context, exchange, routingKey string, message any) error {
 	body, err := json.Marshal(message)
 	if err != nil {
 		return fmt.Errorf("failed to marshal message: %w", err)
