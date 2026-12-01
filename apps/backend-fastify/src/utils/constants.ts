@@ -1,13 +1,11 @@
-import { fileURLToPath } from "url";
-import { dirname, join } from "path";
-import { config } from "dotenv";
+import { join } from "path";
 
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = dirname(__filename);
-
-
-config({ path: join(__dirname, "..", "..", ".env") });
+try {
+  process.loadEnvFile(join(import.meta.dirname, "..", "..", ".env"));
+} catch {
+  // The file is optional: every variable below has a default.
+}
 
 export const PORT = parseInt(process.env.PORT || "8000");
 export const REDIS_HOST = process.env.REDIS_HOST || "localhost";

@@ -84,7 +84,7 @@ SHA-256 sums are in [`checksums.txt`](https://github.com/piyush-gambhir/safeshar
 
 ## Quickstart
 
-Requires Node 26 (`.nvmrc` pins 26.13.1), pnpm 12.23.0 (`corepack enable`) and Redis on `localhost:6379`.
+Requires Node 26 (`.nvmrc` pins 26.13.1), pnpm 12.25.1 (`corepack enable`) and Redis on `localhost:6379`.
 
 ```bash
 pnpm install

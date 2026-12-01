@@ -1,12 +1,10 @@
 import { app, BrowserWindow, ipcMain } from "electron";
 import { createRequire } from "node:module";
-import { fileURLToPath } from "node:url";
 import path from "node:path";
 import WebTorrent from "webtorrent";
 import { seedFile, downloadFile } from "./transfers";
 
 const require = createRequire(import.meta.url);
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 
 
@@ -17,7 +15,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 
 
-process.env.APP_ROOT = path.join(__dirname, "..");
+process.env.APP_ROOT = path.join(import.meta.dirname, "..");
 
 
 const ELECTRON_START_URL = process.env.ELECTRON_START_URL;
@@ -52,7 +50,7 @@ function createWindow() {
         width: 1200,
         height: 800,
         webPreferences: {
-            preload: path.join(__dirname, "preload.cjs"),
+            preload: path.join(import.meta.dirname, "preload.cjs"),
             nodeIntegration: false,
             contextIsolation: true,
         },
